@@ -5,6 +5,8 @@ import ModuleAddScreen from './src/components/screens/ModuleAddScreens';
 import ModuleModifyScreen from './src/components/screens/ModuleModifyScreens';
 import ModuleViewScreen from './src/components/screens/ModuleViewScreens';
 
+//crudler application
+
 const Stack = createNativeStackNavigator();
 
 export const App = () => {
