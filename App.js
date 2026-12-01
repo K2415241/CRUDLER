@@ -22,9 +22,9 @@ export const App = () => {
   return (
     <NavigationContainer>
       <Stack.Navigator 
-      initialRouteName="ModuleViewScreen"
+      initialRouteName="ModuleListScreen"
       screenOptions={ {
-        headerStyle: { backgroundColr: 'black'},
+        headerStyle: { backgroundColor: 'black'},
         headerTintColor: 'white',
       }}
       >
@@ -38,19 +38,19 @@ export const App = () => {
       <Stack.Screen
       name="ModuleAddScreen"
       component={ModuleAddScreen}
-      option={{title: 'Add module'}}
+      options={{title: 'Add module'}}
       />
 
       <Stack.Screen
       name="ModuleModifyScreen"
       component={ModuleModifyScreen}
-      option={{title: 'Modify module'}}
+      options={{title: 'Modify module'}}
       />
 
       <Stack.Screen
       name="ModuleViewScreen"
       component={ModuleViewScreen}
-      option={{title: 'View module'}}
+      options={{title: 'View module'}}
       />
 
 
